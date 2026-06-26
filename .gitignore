@@ -1,0 +1,26 @@
+# Visual Studio / C++
+.vs/
+.vscode/
+*.o
+*.obj
+*.exe
+*.dll
+*.pdb
+*.log
+*.ilk
+*.aps
+*.ipch
+*.suo
+*.user
+*.sdf
+*.opensdf
+*.cache
+*.tlog
+*.idb
+*.pch
+*.ipdb
+
+# Build outputs
+x64/
+Debug/
+Release/
